@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SmartTurf</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00ff88;
+            --primary-dark: #00cc6e;
+            --bg: #0a0e14;
+            --card-bg: #151b23;
+            --text: #e1e4e8;
+            --text-muted: #8b949e;
+            --accent: #1f6feb;
+            --border: #30363d;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 40px;
+            background: var(--card-bg);
+            border-radius: 24px;
+            border: 1px solid var(--border);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 30px;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            letter-spacing: -1px;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--primary);
+            font-size: 1.6rem;
+            margin-top: 40px;
+            border-left: 4px solid var(--primary);
+            padding-left: 15px;
+        }
+
+        h3 {
+            color: var(--text);
+            font-size: 1.2rem;
+            margin-top: 25px;
+        }
+
+        p, li {
+            color: #c9d1d9;
+            font-size: 1.05rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .section-icon {
+            margin-right: 10px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+                padding: 20px;
+            }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>SmartTurf Privacy Policy</h1>
+        <div class="last-updated">Last Updated: March 2026</div>
+        <p>Your privacy is central to our sports experience. We are committed to protecting your personal data while providing intelligent turf booking and player analysis.</p>
+    </header>
+
+    <h2>1. Information We Collect</h2>
+    
+    <h3>1.1 Personal & Account Information</h3>
+    <ul>
+        <li><span class="highlight">Identity:</span> Name, Phone Number (for OTP authentication), and Email Address.</li>
+        <li><span class="highlight">Profile:</span> User roles (Player / Turf Owner / Coach), Age, and Sports Preferences.</li>
+        <li><span class="highlight">Physical Device:</span> IP address, unique device identifiers, and operating system.</li>
+    </ul>
+
+    <h3>1.2 Sports & Skill Data</h3>
+    <ul>
+        <li><span class="highlight">Performance Stats:</span> Skill levels in various sports (Football, Cricket, etc.), preferred positions, and player questionnaire answers.</li>
+        <li><span class="highlight">Activity:</span> Match history, tournament participation, and team memberships.</li>
+    </ul>
+
+    <h3>1.3 Booking & Payment Data</h3>
+    <ul>
+        <li><span class="highlight">Transactions:</span> Booking history, selected slots, turf locations, and durations.</li>
+        <li><span class="highlight">Payments:</span> Transaction status and IDs. We process payments securely via <span class="highlight">Razorpay</span> and do not store sensitive card or UPI credentials on our servers.</li>
+    </ul>
+
+    <h3>1.4 Location Data</h3>
+    <ul>
+        <li>We collect location data to show you the <span class="highlight">nearest available turfs</span> and provide AI-based recommendations tailored to your suburb in Chennai and surrounding areas.</li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+        <li>To manage turf <span class="highlight">bookings and slot availability</span> in real-time.</li>
+        <li>To power our <span class="highlight">AI Smart Prediction</span> engine for slot demand and price trends.</li>
+        <li>To generate dynamic <span class="highlight">AI Player Analysis</span> and facility recommendations.</li>
+        <li>To organize and manage <span class="highlight">Tournaments</span> and Team interactions.</li>
+        <li>To send automated booking confirmations and slot reminders via our background scheduler.</li>
+    </ul>
+
+    <h2>3. AI Analytics & Data Processing</h2>
+    <p>SmartTurf uses Advanced AI models (including Gemini and Anthropic) to:</p>
+    <ul>
+        <li>Analyze historical booking patterns to suggest the best times to play.</li>
+        <li>Profile your playing style based on questionnaire data to suggest suitable tournaments.</li>
+        <li>Provide a conversational AI Chatbot to assist with bookings.</li>
+    </ul>
+    <p>We process this data securely and anonymize it whenever possible for training our localized prediction models.</p>
+
+    <h2>4. Data Security</h2>
+    <p>We implement professional-grade security measures:</p>
+    <ul>
+        <li><span class="highlight">Encrypted Transmission:</span> All data between the app and backend is sent over HTTPS.</li>
+        <li><span class="highlight">Secure Storage:</span> Passwords and sensitive identifiers are hashed and stored in isolated environments.</li>
+        <li><span class="highlight">Access Control:</span> Only authorized personnel can access infrastructure logs for troubleshooting.</li>
+    </ul>
+
+    <h2>5. Third-Party Services</h2>
+    <p>SmartTurf integrates with trusted partners to enhance experience:</p>
+    <ul>
+        <li><span class="highlight">Google Maps:</span> For location and venue discovery.</li>
+        <li><span class="highlight">Razorpay:</span> For secure, encrypted payment processing.</li>
+        <li><span class="highlight">OpenAI/Anthropic/Google AI:</span> For intelligent chatbot and statistical analysis.</li>
+        <li><span class="highlight">Firebase:</span> For reliable app notifications and updates.</li>
+    </ul>
+
+    <h2>6. User Rights</h2>
+    <p>As a user of SmartTurf, you have the right to:</p>
+    <ul>
+        <li>Access and edit your profile and sports preferences.</li>
+        <li>Request a copy of your stored booking and analysis data.</li>
+        <li>Request <span class="highlight">account deletion</span> or data erasure via the App Settings.</li>
+    </ul>
+
+    <h2>7. Policy Updates</h2>
+    <p>We may update this policy periodically to reflect new features or regulatory changes. Significant changes will be announced via in-app notifications.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have questions about your data or this policy, reach out to us:</p>
+    <ul>
+        <li>Email: <a href="mailto:support@smartturf.app">support@smartturf.app</a></li>
+        <li>Help Center: Available in the SmartTurf App under Settings &rarr; Help & Support</li>
+    </ul>
+
+    <div class="footer">
+        &copy; 2026 SmartTurf Sports Tech. All rights reserved.
+    </div>
+</div>
+
+</body>
+</html>
